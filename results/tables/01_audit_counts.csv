@@ -1,0 +1,11 @@
+metric,value
+n_rows,15502
+n_compounds,10725
+n_poi_uniprot,423
+n_poi_name,572
+n_e3,23
+n_e3_poi_pairs,752
+n_smiles,10728
+n_with_dc50,3592
+n_with_dmax,2729
+n_with_dc50_or_dmax,4043

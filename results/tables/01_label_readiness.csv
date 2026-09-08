@@ -1,0 +1,9 @@
+metric,value
+rows_total,15502
+dc50_raw_nonnull,3592
+dc50_numeric,2646
+dmax_raw_nonnull,2729
+dmax_numeric,1798
+dc50_or_dmax_numeric,2928
+dc50_le_100nM,1857
+dmax_ge_50,1500

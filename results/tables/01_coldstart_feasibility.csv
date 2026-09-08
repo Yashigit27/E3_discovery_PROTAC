@@ -1,0 +1,8 @@
+metric,value
+labeled_rows,2928
+labeled_e3,14
+labeled_poi,198
+labeled_pairs,281
+e3_with_ge5_rows,8
+poi_with_ge5_rows,84
+decision,"TRY double cold-start, but also report unseen-E3 as co-headline"
