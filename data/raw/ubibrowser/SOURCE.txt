@@ -1,0 +1,10 @@
+UbiBrowser 2.0 — known/literature ESIs only (not predictions)
+
+Downloaded 2026-09-08 from:
+http://ubibrowser.bio-it.cn/ubibrowser_v3/Public/download/literature/literature.E3.txt
+
+Paper: Wang et al. 2022. NAR. https://doi.org/10.1093/nar/gkab962
+Total known ESIs: 4068 (H.sapiens 2926)
+
+Use as experimental gold/overlap check with UbiNet.
+Do NOT use predicted proteome-wide files as training labels.

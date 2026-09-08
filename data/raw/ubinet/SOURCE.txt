@@ -1,0 +1,12 @@
+UbiNet 2.0 (live site down, fetched from Internet Archive)
+
+Live site (404 as of 2026-09-08): https://awi.cuhk.edu.cn/~ubinet/index.php
+Archive snapshot: 2024-09-20
+Paper: Li et al. 2021. Database. https://doi.org/10.1093/database/baab010
+
+Main ESI table for training: dbESI_Search_1125.txt
+- 3332 experimentally verified ESIs (matches the paper)
+- Human–human: 2452 pairs, 365 E3s, 1382 substrates
+
+Do not use UbiBrowser predicted ESIs as labels.
+For a second experimentally curated set see ../ubibrowser/literature.E3.txt
